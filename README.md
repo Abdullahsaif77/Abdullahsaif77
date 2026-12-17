@@ -1,12 +1,12 @@
 **A passionate Software Engineer || Ai/Ml Engineer || Full Stack Engineer**
 
-Email Me 👉 ✉️ **abdullahdev7768@gmail.com** For Collaboration/Project or Anything Else.
+Email Me 👉 ✉️ **abdullahdeveloper7768@gmail.com** For Collaboration/Project or Anything Else.
 
 - 🔭 **I’m currently working on:** Saas Project about Logistics
 - 🌱 **I’m currently learning:** AI/Ml 
 - 👯 **I’m looking to collaborate on:** Logistics if you have knowledge about google maps api.
 - 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** abdullahdev7768@gmail.com
+- 📫 **How to reach me:** abdullahdeveloper7768@gmail.com
 - 😄 **Pronouns:** Abdullah Saif
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 
